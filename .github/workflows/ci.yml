@@ -32,5 +32,7 @@ jobs:
       #   with:
       #     token: ${{ secrets.CODECOV_TOKEN }}
       - name: Test(e2e)
+        env:
+          ADMIN_JWT_SECRET: ci-only-health-check-fixture
         run: |
           yarn run test:e2e
